@@ -17,13 +17,7 @@ Tipo do evento: **Online**
 
 Ferramenta de transmissão: **Google Meet**
 
-Tecnologias e tópicos abordados: **???????????????????????????? Inteligência Artificial, Produtividade, Engenharia de Software, Segurança, Monitoramento, Observabilidade, Engenharia de Prompt, OWASP,
-
-Grafana stack, Grafana Tempo, Grafana Loki, OpenTelemetry, Prometheus, Grafana Cloud, Langfuse, AI Gateways, Azure AI Gateway, Apache APISIX
-
-NVIDIA NeMo Guardrails
-
- GitHub Copilot, Microsoft Foundry, OpenAI, Claude, LLMs, MCP Servers, AI Gateways, Azure AI Gateway, Azure API Management, APISIX...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Produtividade, Engenharia de Software, Segurança, Monitoramento, Observabilidade, Engenharia de Prompt, OWASP, MCP Servers, Documentação de Sistemas, draw.io, Mermaid, Excalidraw, Docker MCP Catalog, Agents de IA, Microsoft Agent Framework, Grafana stack, Grafana Tempo, Grafana Loki, OpenTelemetry, Prometheus, Grafana Cloud, Langfuse, AI Gateways, Azure AI Gateway, Apache APISIX, NVIDIA NeMo Guardrails, GitHub Copilot, Microsoft Foundry, OpenAI, Claude, LLMs**
 
 Número de participantes: **?? pessoas (pico de audiência ao longo da live)**
 
