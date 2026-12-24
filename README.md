@@ -29,6 +29,12 @@ Deixamos meus  agradecimentos à **Jeniffer Frigo** por todo o apoio para que eu
 
 ![Audiência](img/audiencia.png)
 
+![Renato apresentando 1](img/ia-01.png)
+
+![Renato apresentando 2](img/ia-03.png)
+
+![Renato apresentando 3](img/ia-04.png)
+
 ![Banner do evento](img/banner-ia-opensource.jpeg)
 
 ![LinkedIn](img/linkedin-01.png)
