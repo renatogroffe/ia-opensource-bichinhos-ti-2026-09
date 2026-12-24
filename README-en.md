@@ -19,7 +19,7 @@ Streaming tool: **Google Meet**
 
 Technologies and topics covered: **Artificial Intelligence, Productivity, Software Engineering, Security, Monitoring, Observability, Prompt Engineering, OWASP, MCP Servers, System Documentation, draw.io, Mermaid, Excalidraw, Docker MCP Catalog, AI Agents, Microsoft Agent Framework, Grafana stack, Grafana Tempo, Grafana Loki, OpenTelemetry, Prometheus, Grafana Cloud, Langfuse, AI Gateways, Azure AI Gateway, Apache APISIX, NVIDIA NeMo Guardrails, GitHub Copilot, Microsoft Foundry, OpenAI, Claude, LLMs**
 
-Number of participants: **?? people (peak audience during the live stream)**
+Number of participants: **17 people (peak audience during the live stream)**
 
 Event link: [**LinkedIn**](https://www.linkedin.com/posts/jenifferfrigo_hoje-%C3%A0s-20h-tem-trilha-de-cloud-devops-share-7505981301569740801-7DGT/)
 
